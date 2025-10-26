@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Part2 DOM Manipulation</title>
+  <style>
+    #styleBox {
+      width: 200px;
+      height: 100px;
+      background-color: lightgray;
+      text-align: center;
+      line-height: 100px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Part2 DOM Manipulation</h1>
+
+  <h2>Task2 Changing Content</h2>
+  <p id="textPara">Original paragraph text.</p>
+  <button onclick="changeText()">Change Text</button>
+
+  <h2>Task3 Changing Styles</h2>
+  <div id="styleBox">Sample Text</div>
+  <button onclick="changeBackground()">Change Background</button>
+  <button onclick="changeFontSize()">Change Font Size</button>
+
+  <h2>Task4 Creating Removing Elements</h2>
+  <ul id="itemList">
+    <li>Item 1</li>
+  </ul>
+  <button onclick="addItem()">Add Item</button>
+  <button onclick="removeItem()">Remove Item</button>
+
+  <script src="script2.js"></script>
+</body>
+</html>
